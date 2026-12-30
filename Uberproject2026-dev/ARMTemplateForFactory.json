@@ -120,7 +120,7 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"p_FILE": {
-													"value": "@item().file",
+													"value": "@{item().file}.json",
 													"type": "Expression"
 												}
 											}
@@ -132,7 +132,7 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"p_file": {
-													"value": "@{item().file}.json",
+													"value": "@item().file\n",
 													"type": "Expression"
 												}
 											}
@@ -174,7 +174,7 @@
 					"location": {
 						"type": "HttpServerLocation",
 						"relativeUrl": {
-							"value": "anshlambagit/Uber_Data_Engineer_Project/refs/heads/main/Data/@{dataset().p_FILE}",
+							"value": "aelukasathwika/repository-files/refs/heads/main/Data/@{dataset().p_FILE}",
 							"type": "Expression"
 						}
 					}
